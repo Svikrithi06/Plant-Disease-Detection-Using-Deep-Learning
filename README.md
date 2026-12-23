@@ -261,7 +261,7 @@ Refer to the respective model folders to explore their outputs.
 
 **Katepalli Svikrithi**
 
-B.Tech – Computer Science and Engineering (AIML & IoT)
+B.Tech – CSE-(AIML & IoT,R&AI)
 
 VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad
 
